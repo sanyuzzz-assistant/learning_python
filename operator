@@ -1,0 +1,20 @@
+#logical operator
+
+#for non-boolean behaviour
+a=10
+b=5
+c=a and b
+print(c)
+#for boolean behaviour
+"""
+a,b=10,5
+c=a>b and b<50
+print(c)
+
+
+#relational op with string
+
+s1="python is easy"
+s2="python"
+print(s1>s2)
+"""
