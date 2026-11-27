@@ -1,4 +1,4 @@
-class employees:
+"""class employees:
     def __init__(self, name, id):
         self.name = name
         self.id = id
@@ -6,4 +6,71 @@ class employees:
         print(f"the id of employees: {self.id} is {self.name}")
 
 e = employees("John", 101)
-e.showdetails()
+e.showdetails()"""
+
+
+
+"""class Father:  #parent class
+    def skills(self):
+        print("Driving")
+
+class son(Father):  #son is child class
+    def hobby(self):
+        print("playing cricket")
+
+s=son()   #object ready
+s.skills()  #parent class chi method call
+s.hobby()   #child class chi method caal
+"""
+
+"""class father:
+    def car(self):
+        print("father has a car")
+
+class son(father):
+    def bike(self):
+        print("son has a bike")
+
+s = son()
+s.car()
+s.bike()  """
+
+#multilevel inheritance
+"""class grandfather:
+    def house(self):
+        print("grandfather has a house")
+
+class father(grandfather):
+    def car(self):
+        print("father has a car")
+
+class son(father):
+    def bike(self):
+        print("son has a bike")  
+
+s = son()
+s.house()
+s.car()
+s.bike() """
+
+# heirarchical inheritance
+
+class father:
+    def house(self):
+        print("father has a house")
+
+class son(father):
+    def bike(self):
+        print("son has a bike")
+
+class daughter(father):
+    def car(self):
+        print("daughter has a car")
+
+s = son()  # object
+s.house()  # father method
+s.bike()   # son method
+
+d = daughter()  # object
+d.house()  # father method
+d.car()    #daughter method
