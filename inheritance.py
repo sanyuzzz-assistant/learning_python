@@ -54,7 +54,7 @@ s.car()
 s.bike() """
 
 # heirarchical inheritance
-
+"""
 class father:
     def house(self):
         print("father has a house")
@@ -73,4 +73,45 @@ s.bike()   # son method
 
 d = daughter()  # object
 d.house()  # father method
-d.car()    #daughter method
+d.car()    #daughter method"""
+
+# multiple inheritance
+
+"""class father:
+    def driving(self):
+        print("driving")
+
+class mother:
+    def cooking(self):
+        print("cooking")
+
+class child(father, mother):
+    def painting(self):
+        print("painting")
+
+c = child()
+c.driving()
+c.cooking()
+c.painting()"""
+
+
+# hybrid inheritance
+
+class A():
+    pass
+
+class B(A):
+    pass
+
+class C(A):
+    pass
+
+class D(B, C):
+    pass
+
+print("A MRO is:", A.mro())
+print("B MRO is:", B.mro())
+print("C MRO is:", C.mro())
+print("D MRO is:", D.mro())
+
+    
