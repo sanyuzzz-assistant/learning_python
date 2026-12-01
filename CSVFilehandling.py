@@ -1,19 +1,46 @@
 import csv
 
+
+import csv
+
+# Create and write data into CSV file
+with open("students.csv", "w", newline="") as file:
+    writer = csv.writer(file)
+
+    writer.writerow(["Name", "Subject", "Marks"])
+    writer.writerow(["Amit", "Python", 85])
+    writer.writerow(["Priya", "Python", 90])
+    writer.writerow(["Rahul", "Python", 78])
+
+# Read data from CSV file
+with open("students.csv", "r") as file:
+    reader = csv.reader(file)
+
+    for row in reader:
+        print(row)
+
+
+
+
+
+
+
+
+
 #4.reading with reader
-f=open("employees.csv","r")
-reader = csv.reader(f)
-print(reader)
-print("------------------")
-data=list(reader)
-print(data)
-print("------------------")
-for row in data:
-    # print(row)
-    for x in row:
-        print(x," ",end="")
-    print()    
-f.close()
+# f=open("employees.csv","r")
+# reader = csv.reader(f)
+# print(reader)
+# print("------------------")
+# data=list(reader)
+# print(data)
+# print("------------------")
+# for row in data:
+#     # print(row)
+#     for x in row:
+#         print(x," ",end="")
+#     print()    
+# f.close()
 
 
 
