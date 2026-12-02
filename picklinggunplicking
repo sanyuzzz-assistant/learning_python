@@ -1,0 +1,88 @@
+
+import threading
+import time
+
+def task1():
+    for i in range(1, 4):
+        print("Task 1:", i)
+        time.sleep(1)
+
+def task2():
+    for i in range(1, 4):
+        print("Task 2:", i)
+        time.sleep(1)
+
+# Creating threads
+t1 = threading.Thread(target=task1)
+t2 = threading.Thread(target=task2)
+
+# Starting threads
+t1.start()
+t2.start()
+
+# Waiting for both threads
+t1.join()
+t2.join()
+
+print("Both tasks completed!")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"""#2.reading object from a file(unplickling)
+import pickle
+class employee:
+    def __init__(self, name, age, sal):
+        self.name = name
+        self.age = age
+        self.sal = sal
+
+    def display(self):
+        print("name:", self.name)
+        print("age:", self.age)
+        print("salary:", self.sal)
+
+f=open("emp.txt","rb")
+e=pickle.load(f)
+print(e)   
+e.display()     """
+
+
+#1.writing object to a file
+# import pickle
+
+# class employee:
+#     def __init__(self, name, age, sal):
+#         self.name = name
+#         self.age = age
+#         self.sal = sal
+
+#     def display(self):
+#         print("name:", self.name)
+#         print("age:", self.age)
+#         print("salary:", self.sal)
+
+# e1=employee(name="john", age=25, sal=25000)
+# #e1.display()
+# f=open("emp.txt","wb")
+# pickle.dump(e1,f)
+# f.close()        

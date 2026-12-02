@@ -1,17 +1,32 @@
+#6.isfile()
+
+import os
+fname=input("enter file name:")
+if os.path.exists(fname):
+    f=open(fname,"r")
+    data=f.read()
+    print(data)
+    f.close()
+else:
+    print("file does not exist")    
+
+
+
+
 #5.tell(),seek()
 
-f=open("test1.txt","r")
-data=f.read(4)
-print(data)
-print(f.tell())
-print("-------------")
-data=f.read(10)
-print(data)
-print("----------")
-f.seek(0)
-data=f.read(10)
-print(data)
-f.close()
+# f=open("test1.txt","r")
+# data=f.read(4)
+# print(data)
+# print(f.tell())
+# print("-------------")
+# data=f.read(10)
+# print(data)
+# print("----------")
+# f.seek(0)
+# data=f.read(10)
+# print(data)
+# f.close()
 
 
 
