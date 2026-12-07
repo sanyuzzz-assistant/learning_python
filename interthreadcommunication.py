@@ -1,0 +1,25 @@
+from threading import *
+import time
+
+from threading import *
+import time
+
+e = Event()
+
+def producer():
+    time.sleep(5)
+    print('producer thread producing items...')
+    time.sleep(5)
+    print('producer thread giving notification by setting event')
+    e.set()
+
+def consumer():
+    print('consumer thread waiting for updation')
+    e.wait()
+    time.sleep(5)
+    print('consumer got notification and consuming items..,')
+
+t1 = Thread(target=producer)
+t2 = Thread(target=consumer)
+t1.start()
+t2.start()        
